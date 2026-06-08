@@ -29,12 +29,12 @@ class MainActivity : AppCompatActivity() {
 
             //Read from thr editText, convert to string then integer
             birthday = editYear.text.toString().toInt()
-            
+
             when (birthday){
                 in 1949..1964 -> txtDisplay.text = "Baby Boomer"
                 in 1964..1980 -> txtDisplay.text = "Generation "
                 in 1981..1994  -> txtDisplay.text = "Millennial"
-                in 1997.. 2012 -> txtDisplay.text ="Generation z"
+                in 1997..2012 -> txtDisplay.text ="Generation z"
                 in 2013..2025 -> txtDisplay.text =" Generaton Alpha"
                 else -> txtDisplay.text = "Please enter the valid brirth year"
 
