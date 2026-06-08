@@ -10,6 +10,10 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 
 class MainActivity : AppCompatActivity() {
+
+   // declare my variable
+    var birthday = 0
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -20,7 +24,18 @@ class MainActivity : AppCompatActivity() {
         val txtDisplay = findViewById<TextView>(R.id.txtDisplay)
         val btnResult = findViewById<Button>(R.id.btnResult)
 
-        // added bu
+        // added button
+        btnResult?.setOnClickListener {
+            txtDisplay.text = birthday.toString().toInt()
+            when (birthday){
+                in 1949..1964 -> txtDisplay.text = "Baby Boomer"
+                in 1964..1980 -> txtDisplay.text = "Generation "
+                in 1981..1994  -> txtDisplay.text = "Millennial"
+                in 1997.. 2012 -> txtDisplay.text ="Generation z"
+                in 2013..2025 -> txtDisplay.text =" Generaton"
+
+            }
+        }
 
 
 
